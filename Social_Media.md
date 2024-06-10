@@ -7,6 +7,7 @@
  - Instagram: Raphael
 
 # Frequenz
+ - Ziel: 2 recycled Instagram Posts pro Woche
  - 10 h/Monat für Instagram Posts (die meisten sind recycled)
  - 1 Newsletter / Monat
 
